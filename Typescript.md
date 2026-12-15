@@ -1,33 +1,32 @@
 <html>
 <body>
 <!--StartFragment--><div><div><div><h1><span><strong>TypeScript for Automation Testers</strong></span></h1><p><span><span><strong>Course:</strong></span></span><span> JavaScript to TypeScript</span><span><br></span><span><span><strong>Target Audience:</strong></span></span><span> Manual QA and Automation QA Beginners</span><span><br></span><span><span><strong>Frameworks:</strong></span></span><span> Cypress and Playwright</span><span><br></span><span><span><strong>Prerequisite:</strong></span></span><span> Basic JavaScript knowledge</span></p><h2><span><strong>Learning Objectives</strong></span></h2><p><span>By the end of these notes, learners should be able to:</span></p><ul><li><div><div><p><span>Understand the differences between JavaScript and TypeScript.</span></p></div></div></li><li><div><div><p><span>Declare variables with appropriate data types.</span></p></div></div></li><li><div><div><p><span>Write normal and arrow functions using TypeScript.</span></p></div></div></li><li><div><div><p><span>Work with arrays, objects and interfaces.</span></p></div></div></li><li><div><div><p><span>Understand classes, inheritance and access modifiers.</span></p></div></div></li><li><div><div><p><span>Understand promises and async/await.</span></p></div></div></li><li><div><div><p><span>Use TypeScript in Cypress and Playwright automation projects.</span></p></div></div></li></ul><h1><span><strong>Index</strong></span></h1><div><div>
-Chapter | Topic
--- | --
-1 | Introduction to JavaScript and TypeScript
-2 | JavaScript vs TypeScript
-3 | Variables – var, let and const
-4 | Data Types
-5 | Arrays
-6 | Objects
-7 | Functions
-8 | Arrow Functions
-9 | Function Parameters and Return Types
-10 | Optional and Default Parameters
-11 | Type Aliases
-12 | Union Types
-13 | Interfaces
-14 | Classes and Objects
-15 | Constructors
-16 | Inheritance
-17 | Access Modifiers
-18 | Promises
-19 | Async and Await
-20 | Import and Export
-21 | Error Handling
-22 | Generics
-23 | TypeScript with Cypress
-24 | TypeScript with Playwright
-25 | Practice Questions
+ 
+* 1 | Introduction to JavaScript and TypeScript
+* 2 | JavaScript vs TypeScript
+* 3 | Variables – var, let and const
+* 4 | Data Types
+* 5 | Arrays
+* 6 | Objects
+* 7 | Functions
+* 8 | Arrow Functions
+* 9 | Function Parameters and Return Types
+* 10 | Optional and Default Parameters
+* 11 | Type Aliases
+* 12 | Union Types
+* 13 | Interfaces
+* 14 | Classes and Objects
+* 15 | Constructors
+* 16 | Inheritance
+* 17 | Access Modifiers
+* 18 | Promises
+* 19 | Async and Await
+* 20 | Import and Export
+* 21 | Error Handling
+* 22 | Generics
+* 23 | TypeScript with Cypress
+* 24 | TypeScript with Playwright
+* 25 | Practice Questions
 
 </div></div><p><span><span><strong>Example:</strong></span></span></p><div><pre dir="ltr"><code>class Tester {
 
